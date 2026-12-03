@@ -1,0 +1,60 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Silis PDK Config v1",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "id",
+    "family",
+    "aliases",
+    "display_name",
+    "node_nm",
+    "license",
+    "nominal_voltage",
+    "default_clock_period_ns",
+    "default_version",
+    "versions",
+    "tool_support",
+    "paths",
+    "corners",
+    "default_corner",
+    "macrocache",
+    "ssa",
+    "verify"
+  ],
+  "properties": {
+    "schema_version": { "type": "integer", "const": 1 },
+    "id": { "type": "string", "minLength": 1 },
+    "family": { "type": "string", "minLength": 1 },
+    "aliases": { "type": "array", "items": { "type": "string" } },
+    "display_name": { "type": "string" },
+    "node_nm": { "type": "number" },
+    "license": { "type": "string" },
+    "nominal_voltage": { "type": "number" },
+    "default_clock_period_ns": { "type": "number" },
+    "default_version": { "type": "string" },
+    "versions": { "type": "object" },
+    "tool_support": {
+      "type": "object",
+      "required": ["yosys", "openroad", "magic", "klayout", "netgen"]
+    },
+    "paths": {
+      "type": "object",
+      "required": ["tech_lef", "std_cell_lef"]
+    },
+    "corners": { "type": "object" },
+    "default_corner": { "type": "string" },
+    "macrocache": {
+      "type": "object",
+      "required": ["namespace", "legacy_namespaces", "openram_subdir"]
+    },
+    "ssa": {
+      "type": "object",
+      "required": ["site_config", "metal_stack", "interconnect", "pdn_defaults", "cells"]
+    },
+    "verify": {
+      "type": "object",
+      "required": ["required_files", "expected_dbu", "expected_site", "expected_layers"]
+    }
+  }
+}
