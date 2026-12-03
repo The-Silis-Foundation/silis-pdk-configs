@@ -29,9 +29,9 @@
       "id": "asap7",
       "display_name": "ASAP7 Predictive FinFET (7nm)",
       "config": "pdks/asap7/config.json",
-      "config_sha256": "4a59ab6e463e4637dc614e1904b85c3d96db4ffc369a02539f1ce54219c5f089",
+      "config_sha256": "c803419f16782c0244604779f6c03f6b87a202b551f36f9a4d288897a3a6d170",
       "fetch": "pdks/asap7/fetch.py",
-      "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
+      "fetch_sha256": "b798aeeb99de5b50611adce1ce88e909e98facf0fcd7d771926bfc0194e378fb"
     },
     "freepdk45": {
       "id": "freepdk45",
