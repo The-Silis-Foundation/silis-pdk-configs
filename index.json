@@ -5,7 +5,7 @@
       "id": "sky130A",
       "display_name": "SkyWater SKY130A (130nm)",
       "config": "pdks/sky130A/config.json",
-      "config_sha256": "3cb573d4aee3423638179b1720ad567e18a8238dd4e8582d2760efe2cd07ed54",
+      "config_sha256": "fc5c487bbf0113951aacd2a4e1f8c990f73e46ee47020f272ec223ac42d0f950",
       "fetch": "pdks/sky130A/fetch.py",
       "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
     },
@@ -13,7 +13,7 @@
       "id": "sky130B",
       "display_name": "SkyWater SKY130B (130nm)",
       "config": "pdks/sky130B/config.json",
-      "config_sha256": "af4bf47741091c239caa15367b664c913f33030f6ec13c4b22480bf164049078",
+      "config_sha256": "46f0af38aebd072c37baedba57196e4bb444d29e8b247cea1b7c290ad786c879",
       "fetch": "pdks/sky130B/fetch.py",
       "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
     },
@@ -21,7 +21,7 @@
       "id": "gf180mcuD",
       "display_name": "GlobalFoundries GF180MCU-D (180nm)",
       "config": "pdks/gf180mcuD/config.json",
-      "config_sha256": "08b16beef98a406f213ba16f331a91d3ab68a83b92e4dd840af8ae2cbc12e56e",
+      "config_sha256": "31d8c1038f67ed51e683c36518a25055043a6e4fecfe7468ab9a6767ed98f320",
       "fetch": "pdks/gf180mcuD/fetch.py",
       "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
     },
