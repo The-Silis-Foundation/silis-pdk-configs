@@ -34,11 +34,21 @@
   "paths": {
     "tech_lef": "${PDK_ROOT}/lef/asap7_tech_1x_201209.lef",
     "std_cell_lef": "${PDK_ROOT}/lef/asap7sc7p5t_28_R_1x_220121a.lef",
-    "extra_lefs": []
+    "extra_lefs": [],
+    "make_tracks_tcl": "${PDK_ROOT}/openRoad/make_tracks.tcl",
+    "set_rc_tcl": "${PDK_ROOT}/setRC.tcl"
   },
   "corners": {
     "tt_025C_0v70": {
       "lib": "${PDK_ROOT}/lib/asap7sc7p5t_RVT_TT_merged.lib",
+      "abc_lib": "${PDK_ROOT}/lib/asap7sc7p5t_RVT_TT_merged.lib",
+      "libs": [
+        "${PDK_ROOT}/lib/asap7sc7p5t_INVBUF_RVT_TT_nldm_220122.lib",
+        "${PDK_ROOT}/lib/asap7sc7p5t_SEQ_RVT_TT_nldm_220123.lib",
+        "${PDK_ROOT}/lib/asap7sc7p5t_SIMPLE_RVT_TT_nldm_211120.lib",
+        "${PDK_ROOT}/lib/asap7sc7p5t_AO_RVT_TT_nldm_211120.lib",
+        "${PDK_ROOT}/lib/asap7sc7p5t_OA_RVT_TT_nldm_211120.lib"
+      ],
       "role": "tt",
       "temp_c": 25,
       "volt_v": 0.7
@@ -53,7 +63,14 @@
     "openram_subdir": "openram"
   },
   "ssa": {
-    "site_config": {},
+    "site_config": {
+      "name": "asap7sc7p5t",
+      "site_name": "asap7sc7p5t",
+      "site": "asap7sc7p5t",
+      "width_um": 0.054,
+      "height_um": 0.27,
+      "dbu": 1000
+    },
     "metal_stack": [
       {
         "name": "M1",
@@ -110,10 +127,65 @@
         "min_width_um": 0.018
       }
     ],
-    "interconnect": {},
-    "pdn_defaults": {},
+    "interconnect": {
+      "pin_hor_layer": "M4",
+      "pin_ver_layer": "M5",
+      "pad_pin_hor_layer": "M4",
+      "pad_pin_ver_layer": "M5",
+      "min_layer": "M2",
+      "max_layer": "M7",
+      "signal_min_layer": "M2",
+      "signal_max_layer": "M7",
+      "clock_min_layer": "M2",
+      "clock_max_layer": "M7",
+      "min_routing_layer": "M2",
+      "max_routing_layer": "M7"
+    },
+    "dont_use_cells": [
+      "*x1p*_ASAP7*",
+      "*xp*_ASAP7*",
+      "SDF*",
+      "ICG*"
+    ],
+    "tap_cell": "TAPCELL_ASAP7_75t_R",
+    "tap_dist": 25,
+    "pdn_defaults": {
+      "pins": ["M6"],
+      "followpin_stripes": [
+        {"layer": "M1", "width": 0.018, "pitch": 0.54, "offset": 0.0, "followpins": true},
+        {"layer": "M2", "width": 0.018, "pitch": 0.54, "offset": 0.0, "followpins": true}
+      ],
+      "connect_pairs": [
+        ["M1", "M2"],
+        ["M2", "M5"],
+        ["M5", "M6"]
+      ],
+      "v_layer": "M5",
+      "h_layer": "M6",
+      "v_width": 0.12,
+      "v_spacing": 0.072,
+      "h_width": 0.288,
+      "h_spacing": 0.096,
+      "v_pitch": 5.4,
+      "h_pitch": 5.4,
+      "v_offset": 0.300,
+      "h_offset": 0.513,
+      "ring_v_layer": "M5",
+      "ring_h_layer": "M6",
+      "ring_width": 0.288,
+      "ring_v_width": 0.216,
+      "ring_h_width": 0.288,
+      "ring_spacing": 0.096,
+      "ring_core_offset": 0.513
+    },
     "cells": {
-      "tapcells": {},
+      "tapcells": {
+        "default": "TAPCELL_ASAP7_75t_R",
+        "cell": "TAPCELL_ASAP7_75t_R",
+        "master": "TAPCELL_ASAP7_75t_R",
+        "distance": 25.0,
+        "distance_um": 25.0
+      },
       "endcaps": {},
       "fillers": [],
       "decaps": [],

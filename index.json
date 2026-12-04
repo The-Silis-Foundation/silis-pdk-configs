@@ -21,7 +21,7 @@
       "id": "gf180mcuD",
       "display_name": "GlobalFoundries GF180MCU-D (180nm)",
       "config": "pdks/gf180mcuD/config.json",
-      "config_sha256": "31d8c1038f67ed51e683c36518a25055043a6e4fecfe7468ab9a6767ed98f320",
+      "config_sha256": "a3e8e8cb039f4c36d577ccab3277c7481e49a8c2f4bd22e1362fd69ae58484f5",
       "fetch": "pdks/gf180mcuD/fetch.py",
       "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
     },
@@ -29,9 +29,9 @@
       "id": "asap7",
       "display_name": "ASAP7 Predictive FinFET (7nm)",
       "config": "pdks/asap7/config.json",
-      "config_sha256": "c803419f16782c0244604779f6c03f6b87a202b551f36f9a4d288897a3a6d170",
+      "config_sha256": "bf9c088c60b66d23c59d5fdef668cf8656ee95ee50edd5530eb5c9933027fe8a",
       "fetch": "pdks/asap7/fetch.py",
-      "fetch_sha256": "b798aeeb99de5b50611adce1ce88e909e98facf0fcd7d771926bfc0194e378fb"
+      "fetch_sha256": "1fece1f65b88a1e055eaa991106e20714242915588eaba958294a49cd8ac1d81"
     },
     "freepdk45": {
       "id": "freepdk45",

@@ -61,7 +61,7 @@
       "height": 5.04,
       "double_height": 5.04,
       "mfg_grid": 0.005,
-      "dbu": 1000
+      "dbu": 2000
     },
     "metal_stack": [
       {
@@ -212,7 +212,7 @@
       "${PDK_ROOT}/gf180mcu_5LM_1TM_9K_9t_tech.lef",
       "${PDK_ROOT}/gf180mcu_5LM_1TM_9K_9t_sc.lef"
     ],
-    "expected_dbu": 1000,
+    "expected_dbu": 2000,
     "expected_site": "GF018hv5v_green_sc9",
     "expected_layers": [
       "Metal1",
