@@ -5,7 +5,7 @@
       "id": "sky130A",
       "display_name": "SkyWater SKY130A (130nm)",
       "config": "pdks/sky130A/config.json",
-      "config_sha256": "fc5c487bbf0113951aacd2a4e1f8c990f73e46ee47020f272ec223ac42d0f950",
+      "config_sha256": "0e945a234ab1ced90ed1d09a9fce6986c94baea8e46add35d4c288b00b2a008f",
       "fetch": "pdks/sky130A/fetch.py",
       "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
     },
@@ -13,7 +13,7 @@
       "id": "sky130B",
       "display_name": "SkyWater SKY130B (130nm)",
       "config": "pdks/sky130B/config.json",
-      "config_sha256": "46f0af38aebd072c37baedba57196e4bb444d29e8b247cea1b7c290ad786c879",
+      "config_sha256": "d283e94ffcdd82cdcc0f58bbd481cda1e01fcf58484ea404921c283f690ae1f3",
       "fetch": "pdks/sky130B/fetch.py",
       "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
     },
@@ -21,7 +21,7 @@
       "id": "gf180mcuD",
       "display_name": "GlobalFoundries GF180MCU-D (180nm)",
       "config": "pdks/gf180mcuD/config.json",
-      "config_sha256": "a3e8e8cb039f4c36d577ccab3277c7481e49a8c2f4bd22e1362fd69ae58484f5",
+      "config_sha256": "f3352997dea95dc65b8f9e1b45e166b80bf19fce83505aeac45e557f4ca17010",
       "fetch": "pdks/gf180mcuD/fetch.py",
       "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
     },
@@ -29,7 +29,7 @@
       "id": "asap7",
       "display_name": "ASAP7 Predictive FinFET (7nm)",
       "config": "pdks/asap7/config.json",
-      "config_sha256": "bf9c088c60b66d23c59d5fdef668cf8656ee95ee50edd5530eb5c9933027fe8a",
+      "config_sha256": "1a06c3083f932524515bb152588a3ae0938c7e68bcfb7530440050ca333921cd",
       "fetch": "pdks/asap7/fetch.py",
       "fetch_sha256": "1fece1f65b88a1e055eaa991106e20714242915588eaba958294a49cd8ac1d81"
     },
@@ -37,7 +37,7 @@
       "id": "freepdk45",
       "display_name": "FreePDK45 / NanGate45 (45nm)",
       "config": "pdks/freepdk45/config.json",
-      "config_sha256": "42e36e2ce41f481169f0cd2ae04364cb128e1118abb6062b06662fb119db6370"
+      "config_sha256": "7cf7e915ce3f7e8f3c834eee3c2853df867748a270b6ab7a1e53356311ab2fd5"
     }
   }
 }

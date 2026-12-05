@@ -51,13 +51,12 @@
   },
   "ssa": {
     "site_config": {
-      "name": "unithd",
-      "double_height_site": "unithddbl",
-      "width": 0.46,
-      "height": 2.72,
-      "double_height": 5.44,
+      "site_name": "FreePDK45_38x28_10R_NP_162NW_34O",
+      "name": "FreePDK45_38x28_10R_NP_162NW_34O",
+      "width": 0.19,
+      "height": 1.4,
       "mfg_grid": 0.005,
-      "dbu": 1000
+      "dbu": 2000
     },
     "metal_stack": [
       {
@@ -112,9 +111,44 @@
         "met1": 0.2,
         "met2": 0.15,
         "met3": 0.15
-      }
+      },
+      "min_routing_layer": "met1",
+      "max_routing_layer": "met5"
     },
-    "pdn_defaults": {},
+    "pdn_defaults": {
+      "rail_layer": "met1",
+      "rail_width": 0.17,
+      "ring_v_layer": "met4",
+      "ring_h_layer": "met5",
+      "ring_width": 2.0,
+      "ring_v_width": 2.0,
+      "ring_h_width": 2.0,
+      "ring_spacing": 1.0,
+      "ring_core_offset": 2.0,
+      "v_layer": "met4",
+      "v_width": 0.8,
+      "v_pitch": 28.0,
+      "v_offset": 14.0,
+      "v_spacing": 0.0,
+      "h_layer": "met5",
+      "h_width": 0.8,
+      "h_pitch": 28.0,
+      "h_offset": 14.0,
+      "h_spacing": 0.0,
+      "trunk_width": 1.6,
+      "macro_halo": 2.0,
+      "row_cut_halo": 5.0,
+      "domain_ring_width": 1.0,
+      "domain_ring_spacing": 1.0,
+      "domain_ring_offset": 1.0,
+      "domain_min_width": 28.0,
+      "macro_connect_layers": [
+        [
+          "met4",
+          "met5"
+        ]
+      ]
+    },
     "cells": {
       "tapcells": {
         "default": "sky130_fd_sc_hd__tapvpwrvgnd_1",
@@ -224,6 +258,18 @@
         "clamp_0": "sky130_fd_sc_hd__lpflow_inputiso0p_1",
         "clamp_1": "sky130_fd_sc_hd__lpflow_inputiso1p_1"
       }
+    },
+    "grid": {
+      "dbu_per_micron": 2000,
+      "manufacturing_grid_um": 0.005
+    },
+    "power_pins": {
+      "std_power_regex": "^VDD$",
+      "std_ground_regex": "^VSS$",
+      "well_power_regex": "^VDD$",
+      "well_ground_regex": "^VSS$",
+      "macro_pg_power_regex": "^VDD$",
+      "macro_pg_ground_regex": "^VSS$"
     }
   },
   "verify": {
