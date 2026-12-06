@@ -5,7 +5,7 @@
       "id": "sky130A",
       "display_name": "SkyWater SKY130A (130nm)",
       "config": "pdks/sky130A/config.json",
-      "config_sha256": "0e945a234ab1ced90ed1d09a9fce6986c94baea8e46add35d4c288b00b2a008f",
+      "config_sha256": "cf47c6e1d04ce84bbe77c820227781980665f34d3a93bd4cbc66e44b511bdc05",
       "fetch": "pdks/sky130A/fetch.py",
       "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
     },
@@ -13,7 +13,7 @@
       "id": "sky130B",
       "display_name": "SkyWater SKY130B (130nm)",
       "config": "pdks/sky130B/config.json",
-      "config_sha256": "d283e94ffcdd82cdcc0f58bbd481cda1e01fcf58484ea404921c283f690ae1f3",
+      "config_sha256": "c3f20ef4268e6752876a4764e7b56643498755aae3d53c24d364d4b5f4b66e6e",
       "fetch": "pdks/sky130B/fetch.py",
       "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
     },
