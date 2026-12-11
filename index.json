@@ -7,7 +7,9 @@
       "config": "pdks/sky130A/config.json",
       "config_sha256": "cf47c6e1d04ce84bbe77c820227781980665f34d3a93bd4cbc66e44b511bdc05",
       "fetch": "pdks/sky130A/fetch.py",
-      "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
+      "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119",
+      "agent_context": "pdks/sky130A/agent_context.md",
+      "agent_context_sha256": "c3bb2f2913a8bfb98e7b520c5bae2d29e509a5c9c4050fff9a02c37147dbb414"
     },
     "sky130B": {
       "id": "sky130B",
@@ -15,7 +17,9 @@
       "config": "pdks/sky130B/config.json",
       "config_sha256": "c3f20ef4268e6752876a4764e7b56643498755aae3d53c24d364d4b5f4b66e6e",
       "fetch": "pdks/sky130B/fetch.py",
-      "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119"
+      "fetch_sha256": "905af6e1f8e8c328bd0804150258f47a265336185d6598f3b0a8c8f232707119",
+      "agent_context": "pdks/sky130B/agent_context.md",
+      "agent_context_sha256": "8e729dbdf1e0aea5f721334f444b5ffa36ef19eba66c45ec5c7bce58980bfb02"
     },
     "gf180mcuD": {
       "id": "gf180mcuD",
@@ -24,7 +28,9 @@
       "config_sha256": "21f779f3b4f19e0a02685d9a853fed3a1337f08eb86264f6b3704dfd712f0ac0",
       "fetch": "pdks/gf180mcuD/fetch.py",
       "fetch_sha256": "00fd9c40d86b90cb9b433c5888c54610e5d17c95ba27aac1c34b8b382793ad12",
-      "default_version": "c6d73a35f524070e85faff4a6a9eef49553ebc2b"
+      "default_version": "c6d73a35f524070e85faff4a6a9eef49553ebc2b",
+      "agent_context": "pdks/gf180mcuD/agent_context.md",
+      "agent_context_sha256": "59727200c35ce795bb3786c496cdf17172f23f0651c44816341df6395218b4bc"
     },
     "asap7": {
       "id": "asap7",
@@ -32,7 +38,9 @@
       "config": "pdks/asap7/config.json",
       "config_sha256": "1a06c3083f932524515bb152588a3ae0938c7e68bcfb7530440050ca333921cd",
       "fetch": "pdks/asap7/fetch.py",
-      "fetch_sha256": "1fece1f65b88a1e055eaa991106e20714242915588eaba958294a49cd8ac1d81"
+      "fetch_sha256": "1fece1f65b88a1e055eaa991106e20714242915588eaba958294a49cd8ac1d81",
+      "agent_context": "pdks/asap7/agent_context.md",
+      "agent_context_sha256": "1f62cc23a0f5e97248a7ddce7b2df52e4e85d18f6df660e9cbaf399b3301bc04"
     },
     "freepdk45": {
       "id": "freepdk45",

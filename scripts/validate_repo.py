@@ -109,6 +109,11 @@ def main():
             assert os.path.isfile(fetch_path), f"Missing {fetch_path}"
             ast_lint_fetch(fetch_path)
             assert sha256_file(fetch_path) == meta["fetch_sha256"], f"SHA-256 mismatch for {fetch_rel}"
+        ctx_rel = meta.get("agent_context")
+        if ctx_rel:
+            ctx_path = os.path.join(ROOT, ctx_rel)
+            assert os.path.isfile(ctx_path), f"Missing {ctx_path}"
+            assert sha256_file(ctx_path) == meta["agent_context_sha256"], f"SHA-256 mismatch for {ctx_rel}"
     print(f"[PASS] Validated {len(pdks)} PDKs in {ROOT}")
 
 
