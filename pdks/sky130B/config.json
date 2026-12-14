@@ -34,6 +34,9 @@
       "${PDK_ROOT}/libs.ref/sky130_fd_io/lef/sky130_ef_io.lef",
       "${PDK_ROOT}/libs.ref/sky130_fd_io/lef/sky130_fd_io.lef",
       "${PDK_ROOT}/libs.ref/sky130_fd_sc_hvl/lef/sky130_fd_sc_hvl.lef"
+    ],
+    "macro_lefs": [
+      "${PDK_ROOT}/libs.ref/sky130_sram_macros/lef/*.lef"
     ]
   },
   "corners": {

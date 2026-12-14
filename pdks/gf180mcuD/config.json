@@ -67,6 +67,9 @@
     "std_cell_lef": "${PDK_ROOT}/gf180mcu_5LM_1TM_9K_9t_sc.lef",
     "extra_lefs": [
       "${PDK_ROOT}/gf180mcu_fd_io.lef"
+    ],
+    "macro_lefs": [
+      "${PDK_ROOT}/libs.ref/gf180mcu_fd_ip_sram/lef/*.lef"
     ]
   },
   "corners": {
